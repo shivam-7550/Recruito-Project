@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import ParticlesBackground from "../../ParticlesBackground";
 import "./ContactForm.css";
 
@@ -21,7 +21,10 @@ const ContactForm = () => {
     event.preventDefault();
 
     // Add the required access key.
-    const payload = { ...formData, access_key: "ef7d6db9-5581-4525-b98a-ca42fb0056f4" };
+    const payload = {
+      ...formData,
+      access_key: "0e71327f-296c-4e02-918c-5f168f783f29",
+    };
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -60,7 +63,9 @@ const ContactForm = () => {
     <div>
       <ParticlesBackground />
       <div className="container">
-        <h1 style={{ color: "white", textAlign: "center", marginBottom: "20px" }}>
+        <h1
+          style={{ color: "white", textAlign: "center", marginBottom: "20px" }}
+        >
           {/* Contact */}
         </h1>
         <form className="contact-form" onSubmit={onSubmit}>
@@ -141,7 +146,8 @@ const ContactForm = () => {
           />
           <p className="waiting">50+ people waiting...</p>
           <p className="footer-text">
-            Elevate the client experience with Fortuna & upgrade your backoffice.
+            Elevate the client experience with Fortuna & upgrade your
+            backoffice.
           </p>
         </div>
       </div>

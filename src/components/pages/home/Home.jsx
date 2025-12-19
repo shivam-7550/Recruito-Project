@@ -1,8 +1,7 @@
-import React from "react";
-import ParticlesBackground from "../../ParticlesBackground";
 import { motion } from "framer-motion";
-import styles from "./home.module.css";
 import { Link } from "react-router-dom";
+import ParticlesBackground from "../../ParticlesBackground";
+import styles from "./home.module.css";
 
 function Home() {
   const lists = [
@@ -94,8 +93,8 @@ function Home() {
                   whileTap={{ scale: 0.9 }}
                   className={styles["fancy"]}
                 >
-                  <Link to ="/Contact">
-                  <button>Get early access</button>
+                  <Link to="/Contact">
+                    <button>Get early access</button>
                   </Link>
                 </motion.div>
               </div>
@@ -265,7 +264,7 @@ function Home() {
             className={styles["seventh-section"]}
           >
             <div className={styles["seventh-title"]}>
-              <h1 clas>Meet Finplus</h1>
+              <h1 clas>Meet Recruito</h1>
             </div>
             <div className={styles["seventh-desc"]}>
               <p>
@@ -309,7 +308,7 @@ function Home() {
           <section className={styles["footer"]}>
             <div className={styles["footer-content"]}>
               <h1>
-                Use TEN Finplus to improve your back office and the customer
+                Use Recruito to improve your back office and the customer
                 experience.
               </h1>
               <motion.div
@@ -317,8 +316,8 @@ function Home() {
                 whileTap={{ scale: 0.9 }}
                 className={styles["fancy"]}
               >
-                <Link to ="/Contact">
-                <button>Contact us</button>
+                <Link to="/Contact">
+                  <button>Contact us</button>
                 </Link>
               </motion.div>
             </div>
